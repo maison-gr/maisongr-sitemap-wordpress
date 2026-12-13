@@ -6,7 +6,7 @@
  * Version:           1.0.2
  * Requires at least: 6.5
  * Requires PHP:      7.4
- * Author:            Maison GR Inc.
+ * Author:            Maison GR
  * Author URI:        https://www.maisongr.com
  * License:           MIT
  * License URI:       https://opensource.org/licenses/MIT
