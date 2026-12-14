@@ -4,6 +4,8 @@ All notable changes to the Maison GR Sitemap WordPress plugin. The format follow
 
 ## [Unreleased]
 
+## [1.0.3] - 2026-12-13
+
 ### Changed
 
 - The author and copyright holder are named "Maison GR" (not "Maison GR Inc.") until the company is incorporated.

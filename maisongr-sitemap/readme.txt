@@ -4,7 +4,7 @@ Tags: sitemap, xml sitemap, seo, google, search engines
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -70,6 +70,9 @@ No. Both list exactly the same addresses: one list presented two ways. The page 
 1. The sitemap page in Twenty Twenty-Five: every page, grouped by section, with a filter and a newest-first sort.
 
 == Changelog ==
+
+= 1.0.3 =
+* The author is named "Maison GR", without "Inc.", until the company is incorporated.
 
 = 1.0.2 =
 * Tested up to WordPress 7.2, and on PHP 8.6.
